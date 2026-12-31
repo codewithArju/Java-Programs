@@ -46,6 +46,8 @@ public class Array2 {
             System.out.print(i + " ");
         }
 
+        // Consume leftover newline
+        sc.nextLine();
         
     }
 }
