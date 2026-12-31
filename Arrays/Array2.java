@@ -36,7 +36,7 @@ public class Array2 {
         ArrayList<Integer> ar = new ArrayList<>();
 
         for (String token : a) {
-            int num = Integer.parseInt(token.trim());
+            int num = Integer.parseInt(token);
             ar.add(num);
         }
 
@@ -46,6 +46,6 @@ public class Array2 {
             System.out.print(i + " ");
         }
 
-        sc.close();
+        
     }
 }
