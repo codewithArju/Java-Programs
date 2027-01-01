@@ -27,7 +27,7 @@ public class Array2 {
         // Consume leftover newline
         sc.nextLine();
 
-        // Case 2 -> Size is unknown
+        // Case 2 -> Comma-separated values
         System.out.println("Enter comma-separated elements:");
 
         String input = sc.nextLine();
@@ -36,7 +36,7 @@ public class Array2 {
         ArrayList<Integer> ar = new ArrayList<>();
 
         for (String token : a) {
-            int num = Integer.parseInt(token);
+            int num = Integer.parseInt(token.trim());
             ar.add(num);
         }
 
@@ -46,8 +46,27 @@ public class Array2 {
             System.out.print(i + " ");
         }
 
-        // Consume leftover newline
-        sc.nextLine();
-        
+        System.out.println();
+
+        // Case 3 -> Space-separated values
+        System.out.println("Enter space-separated elements:");
+
+        String input1 = sc.nextLine();
+        String a1[] = input1.trim().split("\\s+");
+
+        ArrayList<Integer> ar1 = new ArrayList<>();
+
+        for (String token : a1) {
+            int num = Integer.parseInt(token);
+            ar1.add(num);
+        }
+
+        System.out.println("ArrayList elements:");
+
+        for (int i : ar1) {
+            System.out.print(i + " ");
+        }
+
+        sc.close();
     }
 }
