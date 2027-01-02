@@ -52,7 +52,7 @@ public class Array2 {
         System.out.println("Enter space-separated elements:");
 
         String input1 = sc.nextLine();
-        String a1[] = input1.trim().split("\\s+");
+        String a1[] = input1.split("\\s+");
 
         ArrayList<Integer> ar1 = new ArrayList<>();
 
@@ -67,12 +67,33 @@ public class Array2 {
             System.out.print(i + " ");
         }
 
+        System.out.println();
+
+        // Case 4 -> Values with square brackets
+        System.out.println("Enter elements with square brackets:");
+
+        String input2 = sc.nextLine();
+
+        if (input2.startsWith("[") && input2.endsWith("]")) {
+
+            String values = input2.substring(1, input2.length() - 1);
+
+            String a2[] = values.split(",");
+
+            ArrayList<Integer> ar2 = new ArrayList<>();
+
+            for (String token : a2) {
+                int num = Integer.parseInt(token.trim());
+                ar2.add(num);
+            }
+
+            System.out.println("ArrayList elements:");
+
+            for (int i : ar2) {
+                System.out.print(i + " ");
+            }
+        }
+
         sc.close();
     }
-    //Case-4
-    String input2 =  sc.nextLine(); 
-     if (input2.startsWith("[") && input2.endsWith("]"))
-     {
-        input0 =input2.substring(0);
-     }
 }
