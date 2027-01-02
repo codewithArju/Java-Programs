@@ -69,4 +69,10 @@ public class Array2 {
 
         sc.close();
     }
+    //Case-4
+    String input2 =  sc.nextLine(); 
+     if (input2.startsWith("[") && input2.endsWith("]"))
+     {
+        input0 =input2.substring(0);
+     }
 }
